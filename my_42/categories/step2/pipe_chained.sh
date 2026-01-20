@@ -1,0 +1,1 @@
+ls Makefile | cat | cat

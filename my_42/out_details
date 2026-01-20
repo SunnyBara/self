@@ -1,0 +1,279 @@
+70
+
+
+=== DETAILS DES ECHECS ===
+
+================================================================================
+ (Mode: file)
+================================================================================
+[FAIL] Test: /work/tests/categories/step1/05_single_quotes.sh
+========================================
+EXIT CODE:
+  Attendu : 0
+  Obtenu  :
+0
+
+STDOUT (Sortie):
+  [Attendu] :
+test $VAR
+  # pas un commentaire
+
+a bc
+foobarbaz
+foobarbaz
+* $ ? | ;
+$(not var)
+$NOTVAR
+a b
+c d
+"
+
+  ------------------
+  [Obtenu]  :
+test $VAR
+  # pas un commentaire
+
+a bc
+foobarbaz
+foobarbaz
+$(not var)
+$NOTVAR
+a b
+c d
+"
+
+
+STDERR (Erreur):
+  [Obtenu]  :
+
+
+================================================================================
+ (Mode: stdin)
+================================================================================
+[FAIL] Test: /work/tests/categories/step1/05_single_quotes.sh
+========================================
+EXIT CODE:
+  Attendu : 0
+  Obtenu  :
+0
+
+STDOUT (Sortie):
+  [Attendu] :
+test $VAR
+  # pas un commentaire
+
+a bc
+foobarbaz
+foobarbaz
+* $ ? | ;
+$(not var)
+$NOTVAR
+a b
+c d
+"
+
+  ------------------
+  [Obtenu]  :
+test $VAR
+  # pas un commentaire
+
+a bc
+foobarbaz
+foobarbaz
+$(not var)
+$NOTVAR
+a b
+c d
+"
+
+
+STDERR (Erreur):
+  [Obtenu]  :
+
+
+================================================================================
+ (Mode: file)
+================================================================================
+[FAIL] Test: /work/tests/categories/step1/06_builtins.sh
+========================================
+EXIT CODE:
+  Attendu : 0
+  Obtenu  :
+0
+
+STDOUT (Sortie):
+  [Attendu] :
+sans_newlinetabttestnnewline
+ilove\tacu
+quote'backslash\\
+
+  ------------------
+  [Obtenu]  :
+sans_newlinetabttestnnewline
+ilove\tacu
+quotebackslash\
+
+
+STDERR (Erreur):
+  [Obtenu]  :
+
+
+================================================================================
+ (Mode: stdin)
+================================================================================
+[FAIL] Test: /work/tests/categories/step1/06_builtins.sh
+========================================
+EXIT CODE:
+  Attendu : 0
+  Obtenu  :
+0
+
+STDOUT (Sortie):
+  [Attendu] :
+sans_newlinetabttestnnewline
+ilove\tacu
+quote'backslash\\
+
+  ------------------
+  [Obtenu]  :
+sans_newlinetabttestnnewline
+ilove\tacu
+quotebackslash\
+
+
+STDERR (Erreur):
+  [Obtenu]  :
+
+
+================================================================================
+ (Mode: stdin)
+================================================================================
+[FAIL] Test: /work/tests/categories/step1/10_dbl_bracket_str.sh
+========================================
+EXIT CODE:
+  Attendu : 0
+  Obtenu  :
+1
+
+STDOUT (Sortie):
+  [Attendu] :
+equal
+neq_ok
+
+  ------------------
+  [Obtenu]  :
+equal
+not_equal
+neq_ok
+neq_fail
+
+
+STDERR (Erreur):
+  [Obtenu]  :
+
+
+================================================================================
+ (Mode: stdin)
+================================================================================
+[FAIL] Test: /work/tests/categories/step1/11_dbl_bracket_int.sh
+========================================
+EXIT CODE:
+  Attendu : 0
+  Obtenu  :
+1
+
+STDOUT (Sortie):
+  [Attendu] :
+eq_ok
+ne_ok
+gt_ok
+lt_ok
+
+  ------------------
+  [Obtenu]  :
+eq_ok
+ne_ok
+gt_ok
+lt_ok
+
+
+STDERR (Erreur):
+  [Obtenu]  :
+
+
+================================================================================
+ (Mode: stdin)
+================================================================================
+[FAIL] Test: /work/tests/categories/step1/12_dbl_paren_arith.sh
+========================================
+EXIT CODE:
+  Attendu : 0
+  Obtenu  :
+1
+
+STDOUT (Sortie):
+  [Attendu] :
+arith_eq_ok
+arith_neq_ok
+
+  ------------------
+  [Obtenu]  :
+arith_eq_ok
+arith_neq_ok
+
+
+STDERR (Erreur):
+  [Obtenu]  :
+
+
+================================================================================
+ (Mode: stdin)
+================================================================================
+[FAIL] Test: /work/tests/categories/step1/13_dbl_bracket_complex.sh
+========================================
+EXIT CODE:
+  Attendu : 0
+  Obtenu  :
+1
+
+STDOUT (Sortie):
+  [Attendu] :
+var_a_ok
+var_cmp_ok
+
+  ------------------
+  [Obtenu]  :
+var_a_ok
+var_cmp_ok
+
+
+STDERR (Erreur):
+  [Obtenu]  :
+
+
+================================================================================
+ (Mode: stdin)
+================================================================================
+[FAIL] Test: /work/tests/categories/step1/14_dbl_paren_complex.sh
+========================================
+EXIT CODE:
+  Attendu : 0
+  Obtenu  :
+1
+
+STDOUT (Sortie):
+  [Attendu] :
+assign_ok
+var_check_ok
+arith_check_ok
+
+  ------------------
+  [Obtenu]  :
+assign_ok
+var_check_ok
+arith_check_ok
+
+
+STDERR (Erreur):
+  [Obtenu]  :
+

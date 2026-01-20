@@ -1,0 +1,5 @@
+VAR=ok; echo "var is $VAR"
+echo "escaped \"quote\""
+echo "newline \n literal"
+echo "'"
+echo "\""

@@ -1,0 +1,3 @@
+echo "Current: $(pwd)"
+echo "Nested: $(echo $(echo deep))"
+for i in $(echo 1 2 3); do echo $i; done
